@@ -1,6 +1,6 @@
 # Our family's way
 
-This is a talk first and a prompt second. Take turns. Write it, draw it or record it. Nobody has to have a good answer right away, and "I don't know yet" counts.
+Talk through these questions together before you paste anything. Take turns, and write, draw or record your answers. Skip any you can't answer yet.
 
 ## Talk it over
 
@@ -51,7 +51,7 @@ Say our family's way back to us in a few short lines, and ask if you got it righ
 
 ## Or start with ours
 
-These are the rules behind *Asgard and the 9 Realms*. Borrow them, and cross out what isn't yours.
+These are the rules behind *Asgard and the 9 Realms*. Use any that fit your family, and delete the rest.
 
 ```text
 - Find out what the old story really says. Then keep it, or change it on purpose.

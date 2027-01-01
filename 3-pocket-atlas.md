@@ -1,6 +1,6 @@
 # The pocket Atlas
 
-Six questions to ask your notes. Write them, draw them in the palace windows in the book, answer out loud on a walk, or let your AI ask.
+Six questions to ask your notes. Write them, draw them in the palace windows in the book, answer out loud, or let your AI ask.
 
 | | Ask | We said |
 | --- | --- | --- |
@@ -25,4 +25,4 @@ Ask our kid about one of the six at a time, in words a kid would use. Wait for t
 At the end, show us all six with our answers in our own words.
 ```
 
-Blank spaces are fine. They're where the next round starts.
+You can come back to any blanks later.

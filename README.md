@@ -2,7 +2,7 @@
 
 Everything you paste goes with a step in the book. Open a page, tap the copy button on the gray box, and paste it into your AI.
 
-**Sovereignty, creativity and joy.** Your family decides what belongs in your game. Your child is the author. If you're laughing, keep going. Underneath it all is the old story, told true, so that you can keep it or change it on purpose.
+**Sovereignty, creativity and joy.** Your family decides what belongs in your game. Your child is the author. Making it should be fun for both of you. Underneath is the old story: find out what it really says, then keep it or change it on purpose.
 
 | When you get to | Grab this |
 | --- | --- |
@@ -16,17 +16,15 @@ Everything you paste goes with a step in the book. Open a page, tap the copy but
 
 Use as much technology as you want, or none at all. At every step a kid can draw it, say it, or let tech help, and switch whenever they like.
 
-- **Draw it:** storyboard the game, then point and tell. To bring a drawing into your AI chat, send a photo of it.
-- **Say it:** talk, act it out, or answer questions on a walk. Record it if you want it typed for you.
+- **Draw it:** storyboard the game and have your kid explain each picture. You can send your AI a photo of the drawing.
+- **Say it:** talk it through, act it out, or answer the questions out loud. Record it if you want it typed for you.
 - **Let tech help:** use an app like Granola to type up what you say, then check its notes together. The prompts here look things up, ask the questions and build.
-
-A game made from paper, blocks or the living room floor is a finished game.
 
 ## Good to know
 
 - Paste your family's way at the start, before the game idea. It shapes every question and every answer that comes after it.
 - A grown-up runs the AI, from their own account. We use Claude. The prompts are plain English, so you can try them in other AI chats that build web pages.
-- Change anything. These are starting points, and you know your family.
+- Change anything you like to suit your family.
 
 The worked example in the book is *Asgard and the 9 Realms*, by Arden, 9.
 

@@ -1,6 +1,6 @@
 # The old story, and ours
 
-Find out what the old story really says. Then keep it, or change it on purpose. Both are good. The fun is in knowing which one you're doing.
+Find out what the old story really says. Then keep it, or change it on purpose.
 
 By hand, read the story together and draw the old one next to yours. With your AI, use the prompt below and check what it finds.
 
@@ -35,9 +35,9 @@ Look things up and check them. Write "not sure" where you aren't. Tell us when t
 
 Leave out anything that doesn't fit our family's way, and tell the grown-up that you did.
 
-Then ask our kid about one row at a time: keep it, change it, or fill the gap with something new? Write down what we choose, so the game remembers that we did it on purpose.
+Then ask our kid about one row at a time: keep it, change it, or fill the gap with something new? Write down what we choose.
 ```
 
 ## Check it together
 
-An AI can get a myth wrong and sound sure about it. Pick two or three rows and look them up in a book. For the Norse stories, the two to ask for at the library are the *Prose Edda* and the *Poetic Edda*. Read ahead first, because some of the stories are rough.
+An AI can get a myth wrong and sound sure about it. Pick two or three rows and look them up in a book. For the Norse stories, the two to ask for at the library are the *Prose Edda* and the *Poetic Edda*. Read ahead first, because some of the stories are violent or meant for adults.

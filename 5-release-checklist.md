@@ -1,8 +1,8 @@
 # The release checklist
 
-A grown-up does the accounts and the clicking. The kid draws the icon and presses the last button.
+A grown-up does the accounts and the clicking. The kid can draw the icon and choose the title.
 
-**Made it on paper?** Draw the box, write down the rules, and teach a friend to play. Then go straight to the feast.
+**Made it on paper?** Draw a cover, write down the rules, and teach a friend to play.
 
 For a game on a screen:
 
@@ -37,8 +37,8 @@ Get our game ready to put online as a plain website on Cloudflare Workers, from 
 - [ ] Android: open it in Chrome, open the menu, then Add to Home screen or Install
 - [ ] Tap the icon
 
-**Celebrate**
+**Share it**
 
-- [ ] Throw a feast
+- [ ] Send the address to someone you'd like to play it
 
 From now on, when you save a new version on GitHub, the game updates itself.
