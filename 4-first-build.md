@@ -30,3 +30,21 @@ We played it.
 
 Fix what got stuck first. Then build the next small piece.
 ```
+
+## Ask a second AI to check it
+
+This is optional. It helps once the game has grown, and before you share it. Connect the second AI to your game's repository, then paste this:
+
+```text
+Please check the code for our family's game. Don't change anything yet.
+
+Look for:
+- Anything that's broken, or that could break on a phone
+- Anything that would lose a player's saved progress
+- Anything that sends information off the player's device
+- Passwords, keys or personal details saved in the files
+
+List what you find in plain words, most important first. Leave the story, the jokes and the look of the game alone.
+```
+
+Take the list back to the AI you build with, and decide together what to fix.

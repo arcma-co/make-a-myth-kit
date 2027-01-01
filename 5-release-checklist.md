@@ -20,7 +20,7 @@ Get our game ready to put online as a plain website on Cloudflare Workers, from 
 
 **Save it on GitHub**
 
-- [ ] Make a new repository and set it to private
+- [ ] Make a new repository and set it to private, if you don't have one for the game yet
 - [ ] Add the game's files
 
 **Put it online with Cloudflare**
