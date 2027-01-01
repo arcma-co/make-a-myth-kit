@@ -2,7 +2,7 @@
 
 Pick the smallest piece you'd want to play. Asgard began with a palace, a hello from Odin and a bridge.
 
-**No screen?** Make that piece on paper or with blocks, and play it. Then answer the three questions at the bottom.
+**No screen?** Make that piece on paper or with blocks, and play it. Then fill in "After you play" below.
 
 ## Paste this
 
